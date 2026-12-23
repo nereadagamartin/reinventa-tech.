@@ -19,8 +19,9 @@ Su objetivo es contribuir a reducir la brecha de género en el sector tecnológi
 - JavaScript
 - HTML
 - CSS
+- Vite
 - Git y GitHub
-- Vercel
+- Netlify
 
 ## Demo interactiva
 
