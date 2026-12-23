@@ -22,10 +22,9 @@ Su objetivo es contribuir a reducir la brecha de género en el sector tecnológi
 - Git y GitHub
 - Vercel
 
-## Demo
+## Demo interactiva
 
-Prototipo web desarrollado durante la hackathon.
-La demo online no se encuentra disponible actualmente.
+[Acceder a Reinventa Tech](https://reinventa-tech.netlify.app/)
 
 ## Autoría
 
