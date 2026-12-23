@@ -24,9 +24,8 @@ Su objetivo es contribuir a reducir la brecha de género en el sector tecnológi
 
 ## Demo
 
-https://reinventa-tech.vercel.app/
-
-<img width="1624" height="587" alt="image" src="https://github.com/user-attachments/assets/1e54d795-392d-437b-9124-8aa34d120118" />
+Prototipo web desarrollado durante la hackathon.
+La demo online no se encuentra disponible actualmente.
 
 ## Autoría
 
